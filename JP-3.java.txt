@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a message: ");
+        String message = sc.nextLine();
+        System.out.println("Given message: " + message);
+        sc.close(); 
+    }
+}
+Output:
+Enter a message: Welcome to java program 
+given message: Welcome to java program

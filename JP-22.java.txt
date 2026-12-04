@@ -1,0 +1,28 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("mark in tamil: ");
+        int tam = sc.nextInt();
+      System.out.print("mark in english: ");
+        int eng = sc.nextInt();
+        System.out.print("mark in maths: ");
+        int math = sc.nextInt();
+        System.out.print("mark in chemistry: ");
+        int che = sc.nextInt();
+        System.out.print("mark in computer science: ");
+        int cs = sc.nextInt();
+        System.out.println("Marks in 5 subjects: " +
+                tam + ", " + eng + ", " + math + ", " + che + ", " + cs);
+        
+        sc.close();
+        
+    }
+}
+output:
+mark in tamil: 89
+mark in english: 96
+mark in maths: 99
+mark in chemistry: 92
+mark in computer science: 89
+Marks in 5 subjects: 89, 96, 99, 92, 89

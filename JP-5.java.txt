@@ -1,0 +1,16 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        double d = sc.nextDouble();
+        System.out.println("Given number: " + d);
+        sc.close();
+    }
+}
+Output1:
+Enter a number:535
+Given number:535.0
+Output2:
+Enter a number:5673.4535
+Given number:5673.4535

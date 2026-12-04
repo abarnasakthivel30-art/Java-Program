@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        double d = sc.nextDouble();
+        System.out.printf("%.2f",d);
+        sc.close();
+    }
+}
+Output:
+Enter a number:53.45553
+Given number:53.45

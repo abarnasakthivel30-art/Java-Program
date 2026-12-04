@@ -1,0 +1,31 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter your name: ");
+        String name = sc.nextLine();
+        System.out.print("Enter your door number: ");
+        String door = sc.nextLine();
+        System.out.print("Enter your street: ");
+        String street = sc.nextLine();
+        System.out.print("Enter your city: ");
+        String city = sc.nextLine();
+        System.out.print("Enter your pincode: ");
+        String pin = sc.nextLine();
+        System.out.println("\nYour Address:\n" + name + "\n" + door + "\n" + street + "\n" + city + "\n" + pin);
+
+        sc.close();
+    }
+}
+output:Enter your name: Abarna
+Enter your door number: 781
+Enter your street: kattur
+Enter your city: dharapuram
+Enter your pincode: 638002
+
+Your Address:
+Abarna
+781
+kattur
+dharapuram
+638002

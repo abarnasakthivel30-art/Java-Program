@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter Date of Birth (DD/MM/YYYY): ");
+        String dob = sc.nextLine();
+
+        System.out.println("Date of Birth: " + dob);
+
+        sc.close();
+    }
+} 
+output:
+Enter Date of Birth (DD/MM/YYYY): 03/09/2007
+Date of Birth: 03/09/2007

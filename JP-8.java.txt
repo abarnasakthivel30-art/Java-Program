@@ -1,0 +1,12 @@
+import java.util.Scanner;
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter an integer: ");
+        int num = sc.nextInt();
+        System.out.printf("Octal: %o", num);
+    }
+}
+Output:
+Enter an integer: 85
+Octal: 125

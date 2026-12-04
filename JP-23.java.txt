@@ -1,0 +1,14 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("enter your bloodgroup: ");
+        String bldgrp = sc.nextLine();
+        System.out.print("Blood Group:"+bldgrp);
+        sc.close();
+        
+    }
+}
+output:
+enter your bloodgroup: B+
+Blood Group:B+

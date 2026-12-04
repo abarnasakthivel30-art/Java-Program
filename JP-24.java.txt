@@ -1,0 +1,13 @@
+import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter current time (HH:MM:SS): ");
+        String time = sc.nextLine();
+        System.out.println("Current Time: " + time);
+        sc.close();
+    }
+}
+output:
+Enter current time (HH:MM:SS): 21:19:35
+Current Time: 21:19:35

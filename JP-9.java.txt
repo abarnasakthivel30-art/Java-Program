@@ -1,0 +1,13 @@
+import java.util.Scanner;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter a hexadecimal number: ");
+        int num = sc.nextInt(16);
+        System.out.println("Integer value: " + num);
+    }
+} 
+OUTPUT:
+Enter a hexadecimal number: 89
+Integer value: 137
